@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 58vh;
+    margin: 10rem 23rem;
+    background-color: lightblue;
+    gap: 1rem;
+    line-height: 2.6;
+    border: 2px solid blue;
+}
+
+input {
+    padding: 1rem;
+    width: 22rem;
+    border-radius: 0.5rem;
+    border: none;
+    outline: none;
+}
+
+input:focus {
+    border: 1px solid blue;
+}
+
+button {
+    padding: 0.5rem;
+    width: 7rem;
+    border-radius: 0.5rem;
+    border: 1px solid blue;
+    background: transparent;
+    transition: 1s;
+}
+button:hover{
+    background: blue;
+    color: white;
+}
